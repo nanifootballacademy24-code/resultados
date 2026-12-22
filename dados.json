@@ -206,7 +206,24 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 1,
+        "cor": "forte",
+        "txt": "Sobe à 1ª Divisão."
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "cor": "meia",
+        "txt": "Disputa a última vaga de subida com os 2ºs das outras séries."
+       }
+      ],
+      "nota": "Sobem 4 equipas: os três vencedores de série e o melhor do grupo dos 2ºs. As equipas B só sobem se a equipa A não estiver na 1ª Divisão."
+     }
     }
    ],
    "jogos": [
@@ -552,7 +569,18 @@
       "n": 9,
       "jogos": []
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 3,
+        "cor": "forte",
+        "txt": "Passa ao apuramento de campeão."
+       }
+      ],
+      "nota": "Nesta prova não há subidas de divisão."
+     }
     }
    ],
    "jogos": [
@@ -889,7 +917,18 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 2,
+        "cor": "forte",
+        "txt": "Passa ao apuramento de campeão."
+       }
+      ],
+      "nota": "Nesta prova não há subidas de divisão."
+     }
     }
    ],
    "jogos": [
@@ -1277,7 +1316,18 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 1,
+        "cor": "forte",
+        "txt": "Campeão distrital."
+       }
+      ],
+      "nota": "Nesta prova não há subidas de divisão."
+     }
     },
     {
      "ed": 223667,
@@ -1377,7 +1427,17 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 2,
+        "cor": "forte",
+        "txt": "Passa à Fase Final."
+       }
+      ]
+     }
     },
     {
      "ed": 223674,
@@ -1688,7 +1748,18 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 2,
+        "cor": "forte",
+        "txt": "Passa à Fase Final."
+       }
+      ],
+      "nota": "3º e 4º vão à Taça de Ouro, 5º e 6º à Taça de Prata. Não há subidas de divisão."
+     }
     },
     {
      "ed": 223681,
@@ -2039,7 +2110,11 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [],
+      "nota": "Nesta série não há subidas nem apuramento: as equipas seguem para a Taça de Bronze."
+     }
     },
     {
      "ed": 223892,
@@ -2348,7 +2423,19 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 2,
+        "cor": "forte",
+        "txt": "Passa à Fase Final."
+       }
+      ],
+      "nota": "As equipas B não podem ir à Fase Final: a vaga passa para a equipa seguinte. Não há subidas de divisão.",
+      "semB": true
+     }
     },
     {
      "ed": 223891,
@@ -2668,7 +2755,19 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 2,
+        "cor": "forte",
+        "txt": "Passa à Fase Final."
+       }
+      ],
+      "nota": "As equipas B não podem ir à Fase Final: a vaga passa para a equipa seguinte. Não há subidas de divisão.",
+      "semB": true
+     }
     },
     {
      "ed": 223888,
@@ -3028,7 +3127,24 @@
        }
       ]
      },
-     "fonte": "FPF"
+     "fonte": "FPF",
+     "regras": {
+      "zonas": [
+       {
+        "de": 1,
+        "ate": 1,
+        "cor": "forte",
+        "txt": "Sobe à 1ª Divisão."
+       },
+       {
+        "de": 2,
+        "ate": 2,
+        "cor": "meia",
+        "txt": "Disputa a última vaga de subida com os 2ºs das outras séries."
+       }
+      ],
+      "nota": "Sobem 4 equipas: os três vencedores de série e o melhor do grupo dos 2ºs."
+     }
     }
    ],
    "jogos": [

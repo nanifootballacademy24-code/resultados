@@ -1,0 +1,3233 @@
+{
+ "estado": {
+  "atualizado": "2026-12-22",
+  "epoca": "2026/27"
+ },
+ "equipas": [
+  {
+   "id": "2012",
+   "nome": "2012",
+   "escalao": "Iniciados",
+   "ordem": 1,
+   "fases": [
+    {
+     "ed": 225067,
+     "nome": "2ª Divisão, Série A",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Olímpico Montijo",
+       "j": 10,
+       "v": 8,
+       "e": 2,
+       "d": 0,
+       "gm": 37,
+       "gs": 3,
+       "pts": 26
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA",
+       "j": 10,
+       "v": 7,
+       "e": 2,
+       "d": 1,
+       "gm": 70,
+       "gs": 6,
+       "pts": 23
+      },
+      {
+       "pos": 3,
+       "equipa": "Paio Pires FC",
+       "j": 10,
+       "v": 7,
+       "e": 1,
+       "d": 2,
+       "gm": 42,
+       "gs": 11,
+       "pts": 22
+      },
+      {
+       "pos": 4,
+       "equipa": "AF Col. Atlântico B",
+       "j": 9,
+       "v": 6,
+       "e": 2,
+       "d": 1,
+       "gm": 66,
+       "gs": 5,
+       "pts": 20
+      },
+      {
+       "pos": 5,
+       "equipa": "Estrela S. André ACRD",
+       "j": 9,
+       "v": 6,
+       "e": 0,
+       "d": 3,
+       "gm": 28,
+       "gs": 13,
+       "pts": 18
+      },
+      {
+       "pos": 6,
+       "equipa": "GDR Portugal",
+       "j": 10,
+       "v": 5,
+       "e": 2,
+       "d": 3,
+       "gm": 22,
+       "gs": 20,
+       "pts": 17
+      },
+      {
+       "pos": 7,
+       "equipa": "Galitos FC",
+       "j": 9,
+       "v": 5,
+       "e": 1,
+       "d": 3,
+       "gm": 27,
+       "gs": 12,
+       "pts": 16
+      },
+      {
+       "pos": 8,
+       "equipa": "CF Trafaria",
+       "j": 9,
+       "v": 4,
+       "e": 0,
+       "d": 5,
+       "gm": 23,
+       "gs": 35,
+       "pts": 12
+      },
+      {
+       "pos": 9,
+       "equipa": "SC Vinhense",
+       "j": 9,
+       "v": 3,
+       "e": 0,
+       "d": 6,
+       "gm": 14,
+       "gs": 33,
+       "pts": 9
+      },
+      {
+       "pos": 10,
+       "equipa": "ACRU Trab. Zambujalense",
+       "j": 9,
+       "v": 2,
+       "e": 0,
+       "d": 7,
+       "gm": 9,
+       "gs": 55,
+       "pts": 6
+      },
+      {
+       "pos": 11,
+       "equipa": "Quintajense FC",
+       "j": 10,
+       "v": 2,
+       "e": 0,
+       "d": 8,
+       "gm": 12,
+       "gs": 43,
+       "pts": 6
+      },
+      {
+       "pos": 12,
+       "equipa": "Sociedade Recreativa Atalaiense",
+       "j": 9,
+       "v": 1,
+       "e": 0,
+       "d": 8,
+       "gm": 7,
+       "gs": 45,
+       "pts": 3
+      },
+      {
+       "pos": 13,
+       "equipa": "GDR O Sindicato",
+       "j": 9,
+       "v": 0,
+       "e": 0,
+       "d": 9,
+       "gm": 4,
+       "gs": 80,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 11,
+      "jogos": [
+       {
+        "casa": "Nani FA",
+        "fora": "AF Col. Atlântico B",
+        "gc": 2,
+        "gf": 2,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Paio Pires FC",
+        "fora": "GDR Portugal",
+        "gc": 1,
+        "gf": 1,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Galitos FC",
+        "fora": "Olímpico Montijo",
+        "gc": 0,
+        "gf": 4,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Quintajense FC",
+        "fora": "GDR O Sindicato",
+        "gc": 2,
+        "gf": 0,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "ACRU Trab. Zambujalense",
+        "fora": "Sociedade Recreativa Atalaiense",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Estrela S. André ACRD",
+        "fora": "CF Trafaria",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-20"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "225067-j2",
+     "d": "2026-10-18",
+     "h": "09:00",
+     "c": false,
+     "adv": "Quintajense FC",
+     "ed": 225067,
+     "jor": 2,
+     "gc": 0,
+     "gf": 11
+    },
+    {
+     "id": "225067-j3",
+     "d": "2026-10-25",
+     "h": "09:00",
+     "c": true,
+     "adv": "CF Trafaria",
+     "ed": 225067,
+     "jor": 3,
+     "gc": 14,
+     "gf": 1
+    },
+    {
+     "id": "225067-j4",
+     "d": "2026-11-01",
+     "h": "11:00",
+     "c": false,
+     "adv": "ACRU Trab. Zambujalense",
+     "ed": 225067,
+     "jor": 4,
+     "gc": 0,
+     "gf": 10
+    },
+    {
+     "id": "225067-j5",
+     "d": "2026-11-08",
+     "h": "09:00",
+     "c": true,
+     "adv": "Sociedade Recreativa Atalaiense",
+     "ed": 225067,
+     "jor": 5,
+     "gc": 11,
+     "gf": 0
+    },
+    {
+     "id": "225067-j6",
+     "d": "2026-11-15",
+     "h": "10:00",
+     "c": false,
+     "adv": "Estrela S. André ACRD",
+     "ed": 225067,
+     "jor": 6,
+     "gc": 0,
+     "gf": 2
+    },
+    {
+     "id": "225067-j7",
+     "d": "2026-11-22",
+     "h": "11:00",
+     "c": true,
+     "adv": "GDR O Sindicato",
+     "ed": 225067,
+     "jor": 7,
+     "gc": 16,
+     "gf": 0
+    },
+    {
+     "id": "225067-j9",
+     "d": "2026-12-06",
+     "h": "10:00",
+     "c": true,
+     "adv": "Olímpico Montijo",
+     "ed": 225067,
+     "jor": 9,
+     "gc": 1,
+     "gf": 1
+    },
+    {
+     "id": "225067-j8",
+     "d": "2026-12-08",
+     "h": "09:00",
+     "c": false,
+     "adv": "SC Vinhense",
+     "ed": 225067,
+     "jor": 8,
+     "gc": 0,
+     "gf": 2
+    },
+    {
+     "id": "225067-j10",
+     "d": "2026-12-13",
+     "h": "09:00",
+     "c": false,
+     "adv": "Paio Pires FC",
+     "ed": 225067,
+     "jor": 10,
+     "gc": 2,
+     "gf": 1
+    },
+    {
+     "id": "225067-j11",
+     "d": "2026-12-20",
+     "h": "09:00",
+     "c": true,
+     "adv": "AF Col. Atlântico B",
+     "ed": 225067,
+     "jor": 11,
+     "gc": 2,
+     "gf": 2
+    },
+    {
+     "id": "225067-j12",
+     "d": "2027-01-10",
+     "h": "10:00",
+     "c": true,
+     "adv": "GDR Portugal",
+     "ed": 225067,
+     "jor": 12
+    },
+    {
+     "id": "225067-j13",
+     "d": "2027-01-17",
+     "h": "10:00",
+     "c": false,
+     "adv": "Galitos FC",
+     "ed": 225067,
+     "jor": 13
+    },
+    {
+     "id": "225067-j15",
+     "d": "2027-02-07",
+     "h": "10:00",
+     "c": true,
+     "adv": "Quintajense FC",
+     "ed": 225067,
+     "jor": 15
+    },
+    {
+     "id": "225067-j16",
+     "d": "2027-02-14",
+     "h": "10:00",
+     "c": false,
+     "adv": "CF Trafaria",
+     "ed": 225067,
+     "jor": 16
+    },
+    {
+     "id": "225067-j17",
+     "d": "2027-02-21",
+     "h": "10:00",
+     "c": true,
+     "adv": "ACRU Trab. Zambujalense",
+     "ed": 225067,
+     "jor": 17
+    },
+    {
+     "id": "225067-j18",
+     "d": "2027-02-28",
+     "h": "10:00",
+     "c": false,
+     "adv": "Sociedade Recreativa Atalaiense",
+     "ed": 225067,
+     "jor": 18
+    },
+    {
+     "id": "225067-j19",
+     "d": "2027-03-07",
+     "h": "10:00",
+     "c": true,
+     "adv": "Estrela S. André ACRD",
+     "ed": 225067,
+     "jor": 19
+    },
+    {
+     "id": "225067-j20",
+     "d": "2027-03-14",
+     "h": "10:00",
+     "c": false,
+     "adv": "GDR O Sindicato",
+     "ed": 225067,
+     "jor": 20
+    },
+    {
+     "id": "225067-j21",
+     "d": "2027-03-21",
+     "h": "10:00",
+     "c": true,
+     "adv": "SC Vinhense",
+     "ed": 225067,
+     "jor": 21
+    },
+    {
+     "id": "225067-j22",
+     "d": "2027-04-04",
+     "h": "10:00",
+     "c": false,
+     "adv": "Olímpico Montijo",
+     "ed": 225067,
+     "jor": 22
+    },
+    {
+     "id": "225067-j23",
+     "d": "2027-04-11",
+     "h": "10:00",
+     "c": true,
+     "adv": "Paio Pires FC",
+     "ed": 225067,
+     "jor": 23
+    },
+    {
+     "id": "225067-j24",
+     "d": "2027-04-25",
+     "h": "10:00",
+     "c": false,
+     "adv": "AF Col. Atlântico B",
+     "ed": 225067,
+     "jor": 24
+    },
+    {
+     "id": "225067-j25",
+     "d": "2027-05-02",
+     "h": "10:00",
+     "c": false,
+     "adv": "GDR Portugal",
+     "ed": 225067,
+     "jor": 25
+    },
+    {
+     "id": "225067-j26",
+     "d": "2027-05-09",
+     "h": "10:00",
+     "c": true,
+     "adv": "Galitos FC",
+     "ed": 225067,
+     "jor": 26
+    }
+   ]
+  },
+  {
+   "id": "2012b",
+   "nome": "2012 B",
+   "escalao": "Sub-15",
+   "ordem": 2,
+   "fases": [
+    {
+     "ed": 225082,
+     "nome": "Liga Revelação, 1ª fase, Série B",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Amora FC",
+       "j": 7,
+       "v": 7,
+       "e": 0,
+       "d": 0,
+       "gm": 45,
+       "gs": 9,
+       "pts": 21
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 25,
+       "gs": 10,
+       "pts": 15
+      },
+      {
+       "pos": 3,
+       "equipa": "AD Almada 2015",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 29,
+       "gs": 5,
+       "pts": 15
+      },
+      {
+       "pos": 4,
+       "equipa": "Paio Pires FC",
+       "j": 7,
+       "v": 4,
+       "e": 0,
+       "d": 3,
+       "gm": 15,
+       "gs": 13,
+       "pts": 12
+      },
+      {
+       "pos": 5,
+       "equipa": "GD EB D. João I",
+       "j": 7,
+       "v": 3,
+       "e": 1,
+       "d": 3,
+       "gm": 18,
+       "gs": 22,
+       "pts": 10
+      },
+      {
+       "pos": 6,
+       "equipa": "Olímpico Montijo",
+       "j": 7,
+       "v": 2,
+       "e": 0,
+       "d": 5,
+       "gm": 16,
+       "gs": 12,
+       "pts": 6
+      },
+      {
+       "pos": 7,
+       "equipa": "SJ Cercalense",
+       "j": 7,
+       "v": 0,
+       "e": 2,
+       "d": 5,
+       "gm": 4,
+       "gs": 41,
+       "pts": 2
+      },
+      {
+       "pos": 8,
+       "equipa": "Cl. Recreio Instrução",
+       "j": 7,
+       "v": 0,
+       "e": 1,
+       "d": 6,
+       "gm": 6,
+       "gs": 46,
+       "pts": 1
+      }
+     ],
+     "jornada": {
+      "n": 9,
+      "jogos": []
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "225082-j1",
+     "d": "2026-10-18",
+     "h": "10:00",
+     "c": false,
+     "adv": "Cl. Recreio Instrução",
+     "ed": 225082,
+     "jor": 1,
+     "gc": 0,
+     "gf": 7
+    },
+    {
+     "id": "225082-j2",
+     "d": "2026-10-25",
+     "h": "11:00",
+     "c": true,
+     "adv": "Amora FC",
+     "ed": 225082,
+     "jor": 2,
+     "gc": 2,
+     "gf": 5
+    },
+    {
+     "id": "225082-j3",
+     "d": "2026-11-08",
+     "h": "11:00",
+     "c": true,
+     "adv": "Olímpico Montijo",
+     "ed": 225082,
+     "jor": 3,
+     "gc": 2,
+     "gf": 0
+    },
+    {
+     "id": "225082-j4",
+     "d": "2026-11-15",
+     "h": "11:00",
+     "c": false,
+     "adv": "Paio Pires FC",
+     "ed": 225082,
+     "jor": 4,
+     "gc": 2,
+     "gf": 3
+    },
+    {
+     "id": "225082-j6",
+     "d": "2026-12-06",
+     "h": "10:00",
+     "c": false,
+     "adv": "SJ Cercalense",
+     "ed": 225082,
+     "jor": 6,
+     "gc": 0,
+     "gf": 8
+    },
+    {
+     "id": "225082-j7",
+     "d": "2026-12-13",
+     "h": "15:00",
+     "c": true,
+     "adv": "GD EB D. João I",
+     "ed": 225082,
+     "jor": 7,
+     "gc": 2,
+     "gf": 3
+    },
+    {
+     "id": "225082-j5",
+     "d": "2026-12-20",
+     "h": "11:00",
+     "c": true,
+     "adv": "AD Almada 2015",
+     "ed": 225082,
+     "jor": 5,
+     "gc": 1,
+     "gf": 0
+    },
+    {
+     "id": "225082-j8",
+     "d": "2027-01-10",
+     "h": "10:00",
+     "c": true,
+     "adv": "Cl. Recreio Instrução",
+     "ed": 225082,
+     "jor": 8
+    },
+    {
+     "id": "225082-j9",
+     "d": "2027-01-17",
+     "h": "10:00",
+     "c": false,
+     "adv": "Amora FC",
+     "ed": 225082,
+     "jor": 9
+    },
+    {
+     "id": "225082-j10",
+     "d": "2027-01-31",
+     "h": "10:00",
+     "c": false,
+     "adv": "Olímpico Montijo",
+     "ed": 225082,
+     "jor": 10
+    },
+    {
+     "id": "225082-j11",
+     "d": "2027-02-07",
+     "h": "10:00",
+     "c": true,
+     "adv": "Paio Pires FC",
+     "ed": 225082,
+     "jor": 11
+    },
+    {
+     "id": "225082-j12",
+     "d": "2027-02-14",
+     "h": "10:00",
+     "c": false,
+     "adv": "AD Almada 2015",
+     "ed": 225082,
+     "jor": 12
+    },
+    {
+     "id": "225082-j13",
+     "d": "2027-02-28",
+     "h": "10:00",
+     "c": true,
+     "adv": "SJ Cercalense",
+     "ed": 225082,
+     "jor": 13
+    },
+    {
+     "id": "225082-j14",
+     "d": "2027-03-07",
+     "h": "10:00",
+     "c": false,
+     "adv": "GD EB D. João I",
+     "ed": 225082,
+     "jor": 14
+    }
+   ]
+  },
+  {
+   "id": "2013",
+   "nome": "2013",
+   "escalao": "Sub-14",
+   "ordem": 3,
+   "fases": [
+    {
+     "ed": 225073,
+     "nome": "Campeonato Elite, 1ª fase, Série A",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Amora FC",
+       "j": 11,
+       "v": 11,
+       "e": 0,
+       "d": 0,
+       "gm": 66,
+       "gs": 3,
+       "pts": 33
+      },
+      {
+       "pos": 2,
+       "equipa": "GD Sesimbra",
+       "j": 11,
+       "v": 9,
+       "e": 0,
+       "d": 2,
+       "gm": 39,
+       "gs": 16,
+       "pts": 27
+      },
+      {
+       "pos": 3,
+       "equipa": "Vitória FC",
+       "j": 11,
+       "v": 6,
+       "e": 3,
+       "d": 2,
+       "gm": 33,
+       "gs": 20,
+       "pts": 21
+      },
+      {
+       "pos": 4,
+       "equipa": "Seixal 1925",
+       "j": 11,
+       "v": 6,
+       "e": 2,
+       "d": 3,
+       "gm": 26,
+       "gs": 15,
+       "pts": 20
+      },
+      {
+       "pos": 5,
+       "equipa": "FC Barreirense",
+       "j": 11,
+       "v": 6,
+       "e": 2,
+       "d": 3,
+       "gm": 40,
+       "gs": 23,
+       "pts": 20
+      },
+      {
+       "pos": 6,
+       "equipa": "Nani FA",
+       "j": 11,
+       "v": 6,
+       "e": 1,
+       "d": 4,
+       "gm": 45,
+       "gs": 20,
+       "pts": 19
+      },
+      {
+       "pos": 7,
+       "equipa": "GD Pescadores Costa Caparica",
+       "j": 11,
+       "v": 6,
+       "e": 0,
+       "d": 5,
+       "gm": 34,
+       "gs": 18,
+       "pts": 18
+      },
+      {
+       "pos": 8,
+       "equipa": "Charneca Caparica FC",
+       "j": 11,
+       "v": 3,
+       "e": 2,
+       "d": 6,
+       "gm": 11,
+       "gs": 27,
+       "pts": 11
+      },
+      {
+       "pos": 9,
+       "equipa": "UF Comércio Indústria",
+       "j": 10,
+       "v": 2,
+       "e": 4,
+       "d": 4,
+       "gm": 17,
+       "gs": 23,
+       "pts": 10
+      },
+      {
+       "pos": 10,
+       "equipa": "EFC Afonsoeirense",
+       "j": 11,
+       "v": 2,
+       "e": 0,
+       "d": 9,
+       "gm": 14,
+       "gs": 39,
+       "pts": 6
+      },
+      {
+       "pos": 11,
+       "equipa": "Palmelense FC",
+       "j": 11,
+       "v": 1,
+       "e": 0,
+       "d": 10,
+       "gm": 12,
+       "gs": 65,
+       "pts": 3
+      },
+      {
+       "pos": 12,
+       "equipa": "Quintajense FC",
+       "j": 10,
+       "v": 0,
+       "e": 0,
+       "d": 10,
+       "gm": 3,
+       "gs": 71,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 11,
+      "jogos": [
+       {
+        "casa": "EFC Afonsoeirense",
+        "fora": "Quintajense FC",
+        "gc": 4,
+        "gf": 2,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Charneca Caparica FC",
+        "fora": "GD Pescadores Costa Caparica",
+        "gc": 0,
+        "gf": 1,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "FC Barreirense",
+        "fora": "GD Sesimbra",
+        "gc": 4,
+        "gf": 2,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Amora FC",
+        "fora": "Vitória FC",
+        "gc": 5,
+        "gf": 0,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Palmelense FC",
+        "fora": "UF Comércio Indústria",
+        "gc": 2,
+        "gf": 4,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "Seixal 1925",
+        "fora": "Nani FA",
+        "gc": 2,
+        "gf": 0,
+        "d": "2026-12-20"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "225073-j1",
+     "d": "2026-10-11",
+     "h": "15:00",
+     "c": true,
+     "adv": "Palmelense FC",
+     "ed": 225073,
+     "jor": 1,
+     "gc": 14,
+     "gf": 0
+    },
+    {
+     "id": "225073-j2",
+     "d": "2026-10-18",
+     "h": "10:00",
+     "c": false,
+     "adv": "UF Comércio Indústria",
+     "ed": 225073,
+     "jor": 2,
+     "gc": 2,
+     "gf": 2
+    },
+    {
+     "id": "225073-j3",
+     "d": "2026-10-25",
+     "h": "10:00",
+     "c": false,
+     "adv": "Vitória FC",
+     "ed": 225073,
+     "jor": 3,
+     "gc": 3,
+     "gf": 2
+    },
+    {
+     "id": "225073-j4",
+     "d": "2026-11-01",
+     "h": "11:00",
+     "c": true,
+     "adv": "GD Pescadores Costa Caparica",
+     "ed": 225073,
+     "jor": 4,
+     "gc": 4,
+     "gf": 1
+    },
+    {
+     "id": "225073-j5",
+     "d": "2026-11-08",
+     "h": "09:00",
+     "c": false,
+     "adv": "EFC Afonsoeirense",
+     "ed": 225073,
+     "jor": 5,
+     "gc": 1,
+     "gf": 6
+    },
+    {
+     "id": "225073-j6",
+     "d": "2026-11-15",
+     "h": "10:00",
+     "c": true,
+     "adv": "GD Sesimbra",
+     "ed": 225073,
+     "jor": 6,
+     "gc": 2,
+     "gf": 4
+    },
+    {
+     "id": "225073-j7",
+     "d": "2026-11-22",
+     "h": "11:00",
+     "c": false,
+     "adv": "Amora FC",
+     "ed": 225073,
+     "jor": 7,
+     "gc": 4,
+     "gf": 0
+    },
+    {
+     "id": "225073-j9",
+     "d": "2026-12-05",
+     "h": "15:00",
+     "c": false,
+     "adv": "Quintajense FC",
+     "ed": 225073,
+     "jor": 9,
+     "gc": 1,
+     "gf": 5
+    },
+    {
+     "id": "225073-j8",
+     "d": "2026-12-08",
+     "h": "09:00",
+     "c": true,
+     "adv": "FC Barreirense",
+     "ed": 225073,
+     "jor": 8,
+     "gc": 4,
+     "gf": 1
+    },
+    {
+     "id": "225073-j10",
+     "d": "2026-12-13",
+     "h": "11:00",
+     "c": true,
+     "adv": "Charneca Caparica FC",
+     "ed": 225073,
+     "jor": 10,
+     "gc": 6,
+     "gf": 1
+    },
+    {
+     "id": "225073-j11",
+     "d": "2026-12-20",
+     "h": "17:00",
+     "c": false,
+     "adv": "Seixal 1925",
+     "ed": 225073,
+     "jor": 11,
+     "gc": 2,
+     "gf": 0
+    },
+    {
+     "id": "225073-j12",
+     "d": "2027-01-10",
+     "h": "10:00",
+     "c": false,
+     "adv": "Palmelense FC",
+     "ed": 225073,
+     "jor": 12
+    },
+    {
+     "id": "225073-j13",
+     "d": "2027-01-17",
+     "h": "10:00",
+     "c": true,
+     "adv": "UF Comércio Indústria",
+     "ed": 225073,
+     "jor": 13
+    },
+    {
+     "id": "225073-j14",
+     "d": "2027-01-24",
+     "h": "10:00",
+     "c": true,
+     "adv": "Vitória FC",
+     "ed": 225073,
+     "jor": 14
+    },
+    {
+     "id": "225073-j15",
+     "d": "2027-01-31",
+     "h": "10:00",
+     "c": false,
+     "adv": "GD Pescadores Costa Caparica",
+     "ed": 225073,
+     "jor": 15
+    },
+    {
+     "id": "225073-j16",
+     "d": "2027-02-07",
+     "h": "10:00",
+     "c": true,
+     "adv": "EFC Afonsoeirense",
+     "ed": 225073,
+     "jor": 16
+    },
+    {
+     "id": "225073-j17",
+     "d": "2027-02-14",
+     "h": "10:00",
+     "c": false,
+     "adv": "GD Sesimbra",
+     "ed": 225073,
+     "jor": 17
+    },
+    {
+     "id": "225073-j18",
+     "d": "2027-02-21",
+     "h": "10:00",
+     "c": true,
+     "adv": "Amora FC",
+     "ed": 225073,
+     "jor": 18
+    },
+    {
+     "id": "225073-j19",
+     "d": "2027-03-07",
+     "h": "10:00",
+     "c": false,
+     "adv": "FC Barreirense",
+     "ed": 225073,
+     "jor": 19
+    },
+    {
+     "id": "225073-j20",
+     "d": "2027-03-14",
+     "h": "10:00",
+     "c": true,
+     "adv": "Quintajense FC",
+     "ed": 225073,
+     "jor": 20
+    },
+    {
+     "id": "225073-j21",
+     "d": "2027-03-21",
+     "h": "10:00",
+     "c": false,
+     "adv": "Charneca Caparica FC",
+     "ed": 225073,
+     "jor": 21
+    },
+    {
+     "id": "225073-j22",
+     "d": "2027-04-11",
+     "h": "10:00",
+     "c": true,
+     "adv": "Seixal 1925",
+     "ed": 225073,
+     "jor": 22
+    }
+   ]
+  },
+  {
+   "id": "2014f7",
+   "nome": "2014 Fut 7",
+   "escalao": "Sub-13",
+   "ordem": 5,
+   "fases": [
+    {
+     "ed": 299203,
+     "nome": "3ª fase, Fase Final",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "AF Col. Atlântico",
+       "j": 1,
+       "v": 1,
+       "e": 0,
+       "d": 0,
+       "gm": 11,
+       "gs": 1,
+       "pts": 3
+      },
+      {
+       "pos": 2,
+       "equipa": "CD Cova Piedade",
+       "j": 1,
+       "v": 1,
+       "e": 0,
+       "d": 0,
+       "gm": 5,
+       "gs": 2,
+       "pts": 3
+      },
+      {
+       "pos": 3,
+       "equipa": "Amora FC",
+       "j": 1,
+       "v": 1,
+       "e": 0,
+       "d": 0,
+       "gm": 3,
+       "gs": 1,
+       "pts": 3
+      },
+      {
+       "pos": 4,
+       "equipa": "Leão Altivo",
+       "j": 1,
+       "v": 1,
+       "e": 0,
+       "d": 0,
+       "gm": 4,
+       "gs": 3,
+       "pts": 3
+      },
+      {
+       "pos": 5,
+       "equipa": "FC Barreirense",
+       "j": 1,
+       "v": 1,
+       "e": 0,
+       "d": 0,
+       "gm": 1,
+       "gs": 0,
+       "pts": 3
+      },
+      {
+       "pos": 6,
+       "equipa": "AD Quinta Conde",
+       "j": 1,
+       "v": 0,
+       "e": 0,
+       "d": 1,
+       "gm": 3,
+       "gs": 4,
+       "pts": 0
+      },
+      {
+       "pos": 7,
+       "equipa": "Nani FA",
+       "j": 1,
+       "v": 0,
+       "e": 0,
+       "d": 1,
+       "gm": 0,
+       "gs": 1,
+       "pts": 0
+      },
+      {
+       "pos": 8,
+       "equipa": "GC Corroios",
+       "j": 1,
+       "v": 0,
+       "e": 0,
+       "d": 1,
+       "gm": 1,
+       "gs": 3,
+       "pts": 0
+      },
+      {
+       "pos": 9,
+       "equipa": "Paio Pires FC",
+       "j": 1,
+       "v": 0,
+       "e": 0,
+       "d": 1,
+       "gm": 2,
+       "gs": 5,
+       "pts": 0
+      },
+      {
+       "pos": 10,
+       "equipa": "GD Fonte da Prata",
+       "j": 1,
+       "v": 0,
+       "e": 0,
+       "d": 1,
+       "gm": 1,
+       "gs": 11,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 1,
+      "jogos": [
+       {
+        "casa": "FC Barreirense",
+        "fora": "Nani FA",
+        "gc": 1,
+        "gf": 0,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "AD Quinta Conde",
+        "fora": "Leão Altivo",
+        "gc": 3,
+        "gf": 4,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "GD Fonte da Prata",
+        "fora": "AF Col. Atlântico",
+        "gc": 1,
+        "gf": 11,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "Paio Pires FC",
+        "fora": "CD Cova Piedade",
+        "gc": 2,
+        "gf": 5,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "Amora FC",
+        "fora": "GC Corroios",
+        "gc": 3,
+        "gf": 1,
+        "d": "2026-12-19"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223667,
+     "nome": "2ª fase, Série C",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Nani FA",
+       "j": 5,
+       "v": 4,
+       "e": 1,
+       "d": 0,
+       "gm": 40,
+       "gs": 5,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "FC Barreirense",
+       "j": 5,
+       "v": 4,
+       "e": 1,
+       "d": 0,
+       "gm": 34,
+       "gs": 4,
+       "pts": 13
+      },
+      {
+       "pos": 3,
+       "equipa": "SR Cruzamento Pegões",
+       "j": 5,
+       "v": 2,
+       "e": 0,
+       "d": 3,
+       "gm": 18,
+       "gs": 19,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "GD Os Amarelos",
+       "j": 5,
+       "v": 1,
+       "e": 2,
+       "d": 2,
+       "gm": 13,
+       "gs": 24,
+       "pts": 5
+      },
+      {
+       "pos": 5,
+       "equipa": "AD Samouquense",
+       "j": 5,
+       "v": 1,
+       "e": 1,
+       "d": 3,
+       "gm": 6,
+       "gs": 25,
+       "pts": 4
+      },
+      {
+       "pos": 6,
+       "equipa": "1.º Maio FC Sarilhense",
+       "j": 5,
+       "v": 0,
+       "e": 1,
+       "d": 4,
+       "gm": 3,
+       "gs": 37,
+       "pts": 1
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "1.º Maio FC Sarilhense",
+        "fora": "Nani FA",
+        "gc": 0,
+        "gf": 14,
+        "d": "2026-12-05"
+       },
+       {
+        "casa": "SR Cruzamento Pegões",
+        "fora": "FC Barreirense",
+        "gc": 1,
+        "gf": 5,
+        "d": "2026-12-05"
+       },
+       {
+        "casa": "GD Os Amarelos",
+        "fora": "AD Samouquense",
+        "gc": 4,
+        "gf": 4,
+        "d": "2026-12-05"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223674,
+     "nome": "1ª fase, Série F",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "CD Cova Piedade",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 31,
+       "gs": 8,
+       "pts": 9
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 25,
+       "gs": 10,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "AD Almada 2015",
+       "j": 4,
+       "v": 2,
+       "e": 1,
+       "d": 1,
+       "gm": 20,
+       "gs": 8,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "GD Pescadores Costa Caparica",
+       "j": 4,
+       "v": 1,
+       "e": 1,
+       "d": 2,
+       "gm": 15,
+       "gs": 17,
+       "pts": 4
+      },
+      {
+       "pos": 5,
+       "equipa": "CF Trafaria",
+       "j": 4,
+       "v": 0,
+       "e": 0,
+       "d": 4,
+       "gm": 4,
+       "gs": 52,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Nani FA",
+        "fora": "CF Trafaria",
+        "gc": 14,
+        "gf": 1,
+        "d": "2026-10-24"
+       },
+       {
+        "casa": "GD Pescadores Costa Caparica",
+        "fora": "AD Almada 2015",
+        "gc": 3,
+        "gf": 3,
+        "d": "2026-10-24"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "223674-j2",
+     "d": "2026-10-03",
+     "h": "11:00",
+     "c": false,
+     "adv": "GD Pescadores Costa Caparica",
+     "ed": 223674,
+     "jor": 2,
+     "gc": 1,
+     "gf": 7
+    },
+    {
+     "id": "223674-j3",
+     "d": "2026-10-05",
+     "h": "09:00",
+     "c": true,
+     "adv": "CD Cova Piedade",
+     "ed": 223674,
+     "jor": 3,
+     "gc": 0,
+     "gf": 5
+    },
+    {
+     "id": "223674-j4",
+     "d": "2026-10-10",
+     "h": "10:30",
+     "c": false,
+     "adv": "AD Almada 2015",
+     "ed": 223674,
+     "jor": 4,
+     "gc": 3,
+     "gf": 4
+    },
+    {
+     "id": "223674-j5",
+     "d": "2026-10-24",
+     "h": "09:00",
+     "c": true,
+     "adv": "CF Trafaria",
+     "ed": 223674,
+     "jor": 5,
+     "gc": 14,
+     "gf": 1
+    },
+    {
+     "id": "223667-j1",
+     "d": "2026-11-07",
+     "h": "15:00",
+     "c": true,
+     "adv": "FC Barreirense",
+     "ed": 223667,
+     "jor": 1,
+     "gc": 2,
+     "gf": 2
+    },
+    {
+     "id": "223667-j2",
+     "d": "2026-11-14",
+     "h": "09:30",
+     "c": false,
+     "adv": "SR Cruzamento Pegões",
+     "ed": 223667,
+     "jor": 2,
+     "gc": 3,
+     "gf": 8
+    },
+    {
+     "id": "223667-j3",
+     "d": "2026-11-21",
+     "h": "10:30",
+     "c": false,
+     "adv": "AD Samouquense",
+     "ed": 223667,
+     "jor": 3,
+     "gc": 0,
+     "gf": 4
+    },
+    {
+     "id": "223667-j5",
+     "d": "2026-12-05",
+     "h": "10:30",
+     "c": false,
+     "adv": "1.º Maio FC Sarilhense",
+     "ed": 223667,
+     "jor": 5,
+     "gc": 0,
+     "gf": 14
+    },
+    {
+     "id": "223667-j4",
+     "d": "2026-12-08",
+     "h": "11:00",
+     "c": true,
+     "adv": "GD Os Amarelos",
+     "ed": 223667,
+     "jor": 4,
+     "gc": 12,
+     "gf": 0
+    },
+    {
+     "id": "299203-j1",
+     "d": "2026-12-19",
+     "h": "09:00",
+     "c": false,
+     "adv": "FC Barreirense",
+     "ed": 299203,
+     "jor": 1,
+     "gc": 1,
+     "gf": 0
+    },
+    {
+     "id": "299203-j2",
+     "d": "2027-01-09",
+     "h": "10:30",
+     "c": true,
+     "adv": "GD Fonte da Prata",
+     "ed": 299203,
+     "jor": 0
+    }
+   ]
+  },
+  {
+   "id": "2014f9",
+   "nome": "2014 Fut 9",
+   "escalao": "Sub-13",
+   "ordem": 4,
+   "fases": [
+    {
+     "ed": 229479,
+     "nome": "Divisão de Honra, 2ª fase, Série B",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Nani FA",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 14,
+       "gs": 6,
+       "pts": 9
+      },
+      {
+       "pos": 2,
+       "equipa": "AF Col. Atlântico",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 10,
+       "gs": 6,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "CR O Grandolense",
+       "j": 3,
+       "v": 2,
+       "e": 0,
+       "d": 1,
+       "gm": 5,
+       "gs": 4,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "GD EB D. João I",
+       "j": 3,
+       "v": 1,
+       "e": 1,
+       "d": 1,
+       "gm": 4,
+       "gs": 5,
+       "pts": 4
+      },
+      {
+       "pos": 5,
+       "equipa": "UF Comércio Indústria",
+       "j": 4,
+       "v": 0,
+       "e": 2,
+       "d": 2,
+       "gm": 1,
+       "gs": 5,
+       "pts": 2
+      },
+      {
+       "pos": 6,
+       "equipa": "Palmelense FC",
+       "j": 4,
+       "v": 0,
+       "e": 1,
+       "d": 3,
+       "gm": 2,
+       "gs": 10,
+       "pts": 1
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Palmelense FC",
+        "fora": "AF Col. Atlântico",
+        "gc": 1,
+        "gf": 3,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "GD EB D. João I",
+        "fora": "Nani FA",
+        "gc": 0,
+        "gf": 3,
+        "d": "2026-12-19"
+       },
+       {
+        "casa": "UF Comércio Indústria",
+        "fora": "CR O Grandolense",
+        "gc": 0,
+        "gf": 1,
+        "d": "2026-12-19"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223681,
+     "nome": "1ª fase, Série E",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Casa Benfica Almada",
+       "j": 7,
+       "v": 6,
+       "e": 0,
+       "d": 1,
+       "gm": 33,
+       "gs": 14,
+       "pts": 18
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 22,
+       "gs": 6,
+       "pts": 15
+      },
+      {
+       "pos": 3,
+       "equipa": "Almada AC",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 18,
+       "gs": 6,
+       "pts": 15
+      },
+      {
+       "pos": 4,
+       "equipa": "GD Pescadores Costa Caparica",
+       "j": 7,
+       "v": 4,
+       "e": 0,
+       "d": 3,
+       "gm": 32,
+       "gs": 9,
+       "pts": 12
+      },
+      {
+       "pos": 5,
+       "equipa": "AD Almada 2015",
+       "j": 7,
+       "v": 4,
+       "e": 0,
+       "d": 3,
+       "gm": 12,
+       "gs": 9,
+       "pts": 12
+      },
+      {
+       "pos": 6,
+       "equipa": "Charneca Caparica FC",
+       "j": 7,
+       "v": 2,
+       "e": 0,
+       "d": 5,
+       "gm": 3,
+       "gs": 18,
+       "pts": 6
+      },
+      {
+       "pos": 7,
+       "equipa": "Beira Mar AC Almada",
+       "j": 7,
+       "v": 2,
+       "e": 0,
+       "d": 5,
+       "gm": 7,
+       "gs": 45,
+       "pts": 6
+      },
+      {
+       "pos": 8,
+       "equipa": "GD Alfarim",
+       "j": 7,
+       "v": 0,
+       "e": 0,
+       "d": 7,
+       "gm": 7,
+       "gs": 27,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 7,
+      "jogos": [
+       {
+        "casa": "Nani FA",
+        "fora": "Almada AC",
+        "gc": 1,
+        "gf": 0,
+        "d": "2026-11-14"
+       },
+       {
+        "casa": "Charneca Caparica FC",
+        "fora": "AD Almada 2015",
+        "gc": 0,
+        "gf": 4,
+        "d": "2026-11-14"
+       },
+       {
+        "casa": "Beira Mar AC Almada",
+        "fora": "GD Alfarim",
+        "gc": 3,
+        "gf": 2,
+        "d": "2026-11-14"
+       },
+       {
+        "casa": "Casa Benfica Almada",
+        "fora": "GD Pescadores Costa Caparica",
+        "gc": 3,
+        "gf": 1,
+        "d": "2026-11-14"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "223681-j1",
+     "d": "2026-09-26",
+     "h": "10:30",
+     "c": false,
+     "adv": "GD Alfarim",
+     "ed": 223681,
+     "jor": 1,
+     "gc": 0,
+     "gf": 2
+    },
+    {
+     "id": "223681-j2",
+     "d": "2026-10-03",
+     "h": "10:30",
+     "c": true,
+     "adv": "Beira Mar AC Almada",
+     "ed": 223681,
+     "jor": 2,
+     "gc": 11,
+     "gf": 1
+    },
+    {
+     "id": "223681-j3",
+     "d": "2026-10-10",
+     "h": "09:30",
+     "c": false,
+     "adv": "Casa Benfica Almada",
+     "ed": 223681,
+     "jor": 3,
+     "gc": 1,
+     "gf": 6
+    },
+    {
+     "id": "223681-j4",
+     "d": "2026-10-17",
+     "h": "10:30",
+     "c": false,
+     "adv": "Charneca Caparica FC",
+     "ed": 223681,
+     "jor": 4,
+     "gc": 1,
+     "gf": 0
+    },
+    {
+     "id": "223681-j5",
+     "d": "2026-10-31",
+     "h": "10:30",
+     "c": true,
+     "adv": "GD Pescadores Costa Caparica",
+     "ed": 223681,
+     "jor": 5,
+     "gc": 2,
+     "gf": 1
+    },
+    {
+     "id": "223681-j6",
+     "d": "2026-11-07",
+     "h": "15:30",
+     "c": false,
+     "adv": "AD Almada 2015",
+     "ed": 223681,
+     "jor": 6,
+     "gc": 2,
+     "gf": 0
+    },
+    {
+     "id": "223681-j7",
+     "d": "2026-11-14",
+     "h": "10:30",
+     "c": true,
+     "adv": "Almada AC",
+     "ed": 223681,
+     "jor": 7,
+     "gc": 1,
+     "gf": 0
+    },
+    {
+     "id": "229479-j3",
+     "d": "2026-12-05",
+     "h": "09:00",
+     "c": false,
+     "adv": "AF Col. Atlântico",
+     "ed": 229479,
+     "jor": 3,
+     "gc": 3,
+     "gf": 2
+    },
+    {
+     "id": "229479-j1",
+     "d": "2026-12-08",
+     "h": "15:00",
+     "c": true,
+     "adv": "CR O Grandolense",
+     "ed": 229479,
+     "jor": 1,
+     "gc": 4,
+     "gf": 2
+    },
+    {
+     "id": "229479-j4",
+     "d": "2026-12-12",
+     "h": "09:00",
+     "c": true,
+     "adv": "Palmelense FC",
+     "ed": 229479,
+     "jor": 4,
+     "gc": 5,
+     "gf": 1
+    },
+    {
+     "id": "229479-j5",
+     "d": "2026-12-19",
+     "h": "10:30",
+     "c": false,
+     "adv": "GD EB D. João I",
+     "ed": 229479,
+     "jor": 5,
+     "gc": 0,
+     "gf": 3
+    },
+    {
+     "id": "229479-j2",
+     "d": "2027-01-09",
+     "h": "10:30",
+     "c": false,
+     "adv": "UF Comércio Indústria",
+     "ed": 229479,
+     "jor": 2
+    }
+   ]
+  },
+  {
+   "id": "2015a",
+   "nome": "2015 A",
+   "escalao": "Sub-12",
+   "ordem": 6,
+   "fases": [
+    {
+     "ed": 228254,
+     "nome": "Taça Pré-Bronze, Série D",
+     "nos": "Nani FA A",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Charneca Caparica FC B",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 12,
+       "gs": 10,
+       "pts": 9
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA A",
+       "j": 4,
+       "v": 2,
+       "e": 1,
+       "d": 1,
+       "gm": 18,
+       "gs": 11,
+       "pts": 7
+      },
+      {
+       "pos": 3,
+       "equipa": "AC Alcacerense",
+       "j": 4,
+       "v": 2,
+       "e": 1,
+       "d": 1,
+       "gm": 14,
+       "gs": 11,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "EFC Afonsoeirense",
+       "j": 4,
+       "v": 1,
+       "e": 0,
+       "d": 3,
+       "gm": 9,
+       "gs": 15,
+       "pts": 3
+      },
+      {
+       "pos": 5,
+       "equipa": "Casa Benfica Almada",
+       "j": 4,
+       "v": 1,
+       "e": 0,
+       "d": 3,
+       "gm": 4,
+       "gs": 10,
+       "pts": 3
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "AC Alcacerense",
+        "fora": "EFC Afonsoeirense",
+        "gc": 1,
+        "gf": 4,
+        "d": "2026-12-12"
+       },
+       {
+        "casa": "Nani FA A",
+        "fora": "Charneca Caparica FC B",
+        "gc": 2,
+        "gf": 4,
+        "d": "2026-12-12"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223892,
+     "nome": "1ª fase, Série L",
+     "nos": "Nani FA A",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "GD Pescadores Costa Caparica",
+       "j": 5,
+       "v": 4,
+       "e": 1,
+       "d": 0,
+       "gm": 18,
+       "gs": 8,
+       "pts": 13
+      },
+      {
+       "pos": 2,
+       "equipa": "CD Cova Piedade B",
+       "j": 5,
+       "v": 3,
+       "e": 1,
+       "d": 1,
+       "gm": 23,
+       "gs": 8,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Monte Caparica AC",
+       "j": 5,
+       "v": 3,
+       "e": 0,
+       "d": 2,
+       "gm": 14,
+       "gs": 19,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "Nani FA A",
+       "j": 5,
+       "v": 2,
+       "e": 0,
+       "d": 3,
+       "gm": 16,
+       "gs": 12,
+       "pts": 6
+      },
+      {
+       "pos": 5,
+       "equipa": "Charneca Caparica FC A",
+       "j": 5,
+       "v": 1,
+       "e": 0,
+       "d": 4,
+       "gm": 9,
+       "gs": 20,
+       "pts": 3
+      },
+      {
+       "pos": 6,
+       "equipa": "AD Almada 2015 B",
+       "j": 5,
+       "v": 1,
+       "e": 0,
+       "d": 4,
+       "gm": 9,
+       "gs": 22,
+       "pts": 3
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Nani FA A",
+        "fora": "CD Cova Piedade B",
+        "gc": 4,
+        "gf": 1,
+        "d": "2026-10-17"
+       },
+       {
+        "casa": "Monte Caparica AC",
+        "fora": "Charneca Caparica FC A",
+        "gc": 4,
+        "gf": 1,
+        "d": "2026-10-17"
+       },
+       {
+        "casa": "AD Almada 2015 B",
+        "fora": "GD Pescadores Costa Caparica",
+        "gc": 1,
+        "gf": 5,
+        "d": "2026-10-17"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "223892-j1",
+     "d": "2026-09-26",
+     "h": "11:45",
+     "c": false,
+     "adv": "AD Almada 2015 B",
+     "ed": 223892,
+     "jor": 1,
+     "gc": 2,
+     "gf": 1
+    },
+    {
+     "id": "223892-j2",
+     "d": "2026-10-03",
+     "h": "09:00",
+     "c": true,
+     "adv": "Charneca Caparica FC A",
+     "ed": 223892,
+     "jor": 2,
+     "gc": 7,
+     "gf": 1
+    },
+    {
+     "id": "223892-j3",
+     "d": "2026-10-05",
+     "h": "10:30",
+     "c": true,
+     "adv": "Monte Caparica AC",
+     "ed": 223892,
+     "jor": 3,
+     "gc": 3,
+     "gf": 4
+    },
+    {
+     "id": "223892-j4",
+     "d": "2026-10-10",
+     "h": "11:00",
+     "c": false,
+     "adv": "GD Pescadores Costa Caparica",
+     "ed": 223892,
+     "jor": 4,
+     "gc": 4,
+     "gf": 1
+    },
+    {
+     "id": "223892-j5",
+     "d": "2026-10-17",
+     "h": "10:30",
+     "c": true,
+     "adv": "CD Cova Piedade B",
+     "ed": 223892,
+     "jor": 5,
+     "gc": 4,
+     "gf": 1
+    },
+    {
+     "id": "228254-j2",
+     "d": "2026-11-07",
+     "h": "10:30",
+     "c": false,
+     "adv": "AC Alcacerense",
+     "ed": 228254,
+     "jor": 2,
+     "gc": 4,
+     "gf": 4
+    },
+    {
+     "id": "228254-j3",
+     "d": "2026-11-21",
+     "h": "11:00",
+     "c": true,
+     "adv": "Casa Benfica Almada",
+     "ed": 228254,
+     "jor": 3,
+     "gc": 5,
+     "gf": 1
+    },
+    {
+     "id": "228254-j4",
+     "d": "2026-12-05",
+     "h": "09:00",
+     "c": false,
+     "adv": "EFC Afonsoeirense",
+     "ed": 228254,
+     "jor": 4,
+     "gc": 2,
+     "gf": 7
+    },
+    {
+     "id": "228254-j5",
+     "d": "2026-12-12",
+     "h": "11:45",
+     "c": true,
+     "adv": "Charneca Caparica FC B",
+     "ed": 228254,
+     "jor": 5,
+     "gc": 2,
+     "gf": 4
+    }
+   ]
+  },
+  {
+   "id": "2015b",
+   "nome": "2015 B",
+   "escalao": "Sub-12",
+   "ordem": 7,
+   "fases": [
+    {
+     "ed": 228245,
+     "nome": "2ª fase, Série B",
+     "nos": "Nani FA B",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Olímpico Montijo A",
+       "j": 5,
+       "v": 5,
+       "e": 0,
+       "d": 0,
+       "gm": 28,
+       "gs": 6,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA B",
+       "j": 5,
+       "v": 4,
+       "e": 0,
+       "d": 1,
+       "gm": 29,
+       "gs": 6,
+       "pts": 12
+      },
+      {
+       "pos": 3,
+       "equipa": "GD Sesimbra",
+       "j": 5,
+       "v": 2,
+       "e": 1,
+       "d": 2,
+       "gm": 14,
+       "gs": 12,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Quintajense FC",
+       "j": 5,
+       "v": 2,
+       "e": 0,
+       "d": 3,
+       "gm": 9,
+       "gs": 24,
+       "pts": 6
+      },
+      {
+       "pos": 5,
+       "equipa": "UFC Moitense",
+       "j": 5,
+       "v": 1,
+       "e": 1,
+       "d": 3,
+       "gm": 11,
+       "gs": 14,
+       "pts": 4
+      },
+      {
+       "pos": 6,
+       "equipa": "AA Pinhal General",
+       "j": 5,
+       "v": 0,
+       "e": 0,
+       "d": 5,
+       "gm": 10,
+       "gs": 39,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Nani FA B",
+        "fora": "UFC Moitense",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-12"
+       },
+       {
+        "casa": "GD Sesimbra",
+        "fora": "Quintajense FC",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-12"
+       },
+       {
+        "casa": "AA Pinhal General",
+        "fora": "Olímpico Montijo A",
+        "gc": 1,
+        "gf": 6,
+        "d": "2026-12-12"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223891,
+     "nome": "1ª fase, Série K",
+     "nos": "Nani FA B",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "AD Almada 2015 A",
+       "j": 5,
+       "v": 5,
+       "e": 0,
+       "d": 0,
+       "gm": 39,
+       "gs": 2,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Almada AC",
+       "j": 5,
+       "v": 3,
+       "e": 1,
+       "d": 1,
+       "gm": 16,
+       "gs": 11,
+       "pts": 10
+      },
+      {
+       "pos": 3,
+       "equipa": "Nani FA B",
+       "j": 5,
+       "v": 3,
+       "e": 0,
+       "d": 2,
+       "gm": 24,
+       "gs": 13,
+       "pts": 9
+      },
+      {
+       "pos": 4,
+       "equipa": "GC Corroios",
+       "j": 5,
+       "v": 2,
+       "e": 1,
+       "d": 2,
+       "gm": 11,
+       "gs": 28,
+       "pts": 7
+      },
+      {
+       "pos": 5,
+       "equipa": "Charneca Caparica FC B",
+       "j": 5,
+       "v": 1,
+       "e": 0,
+       "d": 4,
+       "gm": 6,
+       "gs": 26,
+       "pts": 3
+      },
+      {
+       "pos": 6,
+       "equipa": "Casa Benfica Almada",
+       "j": 5,
+       "v": 0,
+       "e": 0,
+       "d": 5,
+       "gm": 5,
+       "gs": 21,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Charneca Caparica FC B",
+        "fora": "GC Corroios",
+        "gc": 1,
+        "gf": 3,
+        "d": "2026-10-17"
+       },
+       {
+        "casa": "Almada AC",
+        "fora": "Casa Benfica Almada",
+        "gc": 3,
+        "gf": 1,
+        "d": "2026-10-17"
+       },
+       {
+        "casa": "AD Almada 2015 A",
+        "fora": "Nani FA B",
+        "gc": 6,
+        "gf": 1,
+        "d": "2026-10-17"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "223891-j1",
+     "d": "2026-09-26",
+     "h": "10:30",
+     "c": false,
+     "adv": "Casa Benfica Almada",
+     "ed": 223891,
+     "jor": 1,
+     "gc": 0,
+     "gf": 2
+    },
+    {
+     "id": "223891-j2",
+     "d": "2026-10-03",
+     "h": "11:45",
+     "c": true,
+     "adv": "GC Corroios",
+     "ed": 223891,
+     "jor": 2,
+     "gc": 11,
+     "gf": 1
+    },
+    {
+     "id": "223891-j3",
+     "d": "2026-10-05",
+     "h": "10:30",
+     "c": false,
+     "adv": "Charneca Caparica FC B",
+     "ed": 223891,
+     "jor": 3,
+     "gc": 2,
+     "gf": 7
+    },
+    {
+     "id": "223891-j4",
+     "d": "2026-10-10",
+     "h": "09:00",
+     "c": true,
+     "adv": "Almada AC",
+     "ed": 223891,
+     "jor": 4,
+     "gc": 3,
+     "gf": 4
+    },
+    {
+     "id": "223891-j5",
+     "d": "2026-10-17",
+     "h": "11:45",
+     "c": false,
+     "adv": "AD Almada 2015 A",
+     "ed": 223891,
+     "jor": 5,
+     "gc": 6,
+     "gf": 1
+    },
+    {
+     "id": "228245-j1",
+     "d": "2026-10-31",
+     "h": "10:30",
+     "c": false,
+     "adv": "Quintajense FC",
+     "ed": 228245,
+     "jor": 1,
+     "gc": 0,
+     "gf": 9
+    },
+    {
+     "id": "228245-j2",
+     "d": "2026-11-07",
+     "h": "09:00",
+     "c": true,
+     "adv": "GD Sesimbra",
+     "ed": 228245,
+     "jor": 2,
+     "gc": 4,
+     "gf": 1
+    },
+    {
+     "id": "228245-j3",
+     "d": "2026-11-21",
+     "h": "09:30",
+     "c": false,
+     "adv": "AA Pinhal General",
+     "ed": 228245,
+     "jor": 3,
+     "gc": 2,
+     "gf": 10
+    },
+    {
+     "id": "228245-j4",
+     "d": "2026-12-05",
+     "h": "10:30",
+     "c": false,
+     "adv": "Olímpico Montijo A",
+     "ed": 228245,
+     "jor": 4,
+     "gc": 3,
+     "gf": 2
+    },
+    {
+     "id": "228245-j5",
+     "d": "2026-12-12",
+     "h": "10:30",
+     "c": true,
+     "adv": "UFC Moitense",
+     "ed": 228245,
+     "jor": 5,
+     "gc": 4,
+     "gf": 0
+    }
+   ]
+  },
+  {
+   "id": "aapg",
+   "nome": "AA Pinhal General",
+   "escalao": "Sub-12",
+   "ordem": 8,
+   "fases": [
+    {
+     "ed": 228245,
+     "nome": "2ª fase, Série B",
+     "nos": "AA Pinhal General",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "Olímpico Montijo A",
+       "j": 5,
+       "v": 5,
+       "e": 0,
+       "d": 0,
+       "gm": 28,
+       "gs": 6,
+       "pts": 15
+      },
+      {
+       "pos": 2,
+       "equipa": "Nani FA B",
+       "j": 5,
+       "v": 4,
+       "e": 0,
+       "d": 1,
+       "gm": 29,
+       "gs": 6,
+       "pts": 12
+      },
+      {
+       "pos": 3,
+       "equipa": "GD Sesimbra",
+       "j": 5,
+       "v": 2,
+       "e": 1,
+       "d": 2,
+       "gm": 14,
+       "gs": 12,
+       "pts": 7
+      },
+      {
+       "pos": 4,
+       "equipa": "Quintajense FC",
+       "j": 5,
+       "v": 2,
+       "e": 0,
+       "d": 3,
+       "gm": 9,
+       "gs": 24,
+       "pts": 6
+      },
+      {
+       "pos": 5,
+       "equipa": "UFC Moitense",
+       "j": 5,
+       "v": 1,
+       "e": 1,
+       "d": 3,
+       "gm": 11,
+       "gs": 14,
+       "pts": 4
+      },
+      {
+       "pos": 6,
+       "equipa": "AA Pinhal General",
+       "j": 5,
+       "v": 0,
+       "e": 0,
+       "d": 5,
+       "gm": 10,
+       "gs": 39,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "Nani FA B",
+        "fora": "UFC Moitense",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-12"
+       },
+       {
+        "casa": "GD Sesimbra",
+        "fora": "Quintajense FC",
+        "gc": 4,
+        "gf": 0,
+        "d": "2026-12-12"
+       },
+       {
+        "casa": "AA Pinhal General",
+        "fora": "Olímpico Montijo A",
+        "gc": 1,
+        "gf": 6,
+        "d": "2026-12-12"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    },
+    {
+     "ed": 223888,
+     "nome": "1ª fase, Série H",
+     "nos": "AA Pinhal General",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "AF Col. Atlântico A",
+       "j": 4,
+       "v": 4,
+       "e": 0,
+       "d": 0,
+       "gm": 37,
+       "gs": 5,
+       "pts": 12
+      },
+      {
+       "pos": 2,
+       "equipa": "FC Barreirense A",
+       "j": 4,
+       "v": 3,
+       "e": 0,
+       "d": 1,
+       "gm": 29,
+       "gs": 9,
+       "pts": 9
+      },
+      {
+       "pos": 3,
+       "equipa": "AA Pinhal General",
+       "j": 4,
+       "v": 2,
+       "e": 0,
+       "d": 2,
+       "gm": 12,
+       "gs": 26,
+       "pts": 6
+      },
+      {
+       "pos": 4,
+       "equipa": "Amora FC B",
+       "j": 4,
+       "v": 1,
+       "e": 0,
+       "d": 3,
+       "gm": 16,
+       "gs": 17,
+       "pts": 3
+      },
+      {
+       "pos": 5,
+       "equipa": "Paio Pires FC",
+       "j": 4,
+       "v": 0,
+       "e": 0,
+       "d": 4,
+       "gm": 3,
+       "gs": 40,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 5,
+      "jogos": [
+       {
+        "casa": "AA Pinhal General",
+        "fora": "Paio Pires FC",
+        "gc": 4,
+        "gf": 3,
+        "d": "2026-10-17"
+       },
+       {
+        "casa": "AF Col. Atlântico A",
+        "fora": "Amora FC B",
+        "gc": 9,
+        "gf": 1,
+        "d": "2026-10-17"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "223888-j2",
+     "d": "2026-10-03",
+     "h": "11:00",
+     "c": false,
+     "adv": "AF Col. Atlântico A",
+     "ed": 223888,
+     "jor": 2,
+     "gc": 10,
+     "gf": 2
+    },
+    {
+     "id": "223888-j3",
+     "d": "2026-10-05",
+     "h": "11:45",
+     "c": true,
+     "adv": "FC Barreirense A",
+     "ed": 223888,
+     "jor": 3,
+     "gc": 1,
+     "gf": 9
+    },
+    {
+     "id": "223888-j4",
+     "d": "2026-10-10",
+     "h": "14:00",
+     "c": false,
+     "adv": "Amora FC B",
+     "ed": 223888,
+     "jor": 4,
+     "gc": 4,
+     "gf": 5
+    },
+    {
+     "id": "223888-j5",
+     "d": "2026-10-17",
+     "h": "09:00",
+     "c": true,
+     "adv": "Paio Pires FC",
+     "ed": 223888,
+     "jor": 5,
+     "gc": 4,
+     "gf": 3
+    },
+    {
+     "id": "228245-j1",
+     "d": "2026-10-31",
+     "h": "11:45",
+     "c": false,
+     "adv": "GD Sesimbra",
+     "ed": 228245,
+     "jor": 1,
+     "gc": 8,
+     "gf": 3
+    },
+    {
+     "id": "228245-j2",
+     "d": "2026-11-07",
+     "h": "10:30",
+     "c": true,
+     "adv": "UFC Moitense",
+     "ed": 228245,
+     "jor": 2,
+     "gc": 3,
+     "gf": 9
+    },
+    {
+     "id": "228245-j3",
+     "d": "2026-11-21",
+     "h": "09:30",
+     "c": true,
+     "adv": "Nani FA B",
+     "ed": 228245,
+     "jor": 3,
+     "gc": 2,
+     "gf": 10
+    },
+    {
+     "id": "228245-j4",
+     "d": "2026-12-05",
+     "h": "11:45",
+     "c": false,
+     "adv": "Quintajense FC",
+     "ed": 228245,
+     "jor": 4,
+     "gc": 6,
+     "gf": 1
+    },
+    {
+     "id": "228245-j5",
+     "d": "2026-12-12",
+     "h": "10:30",
+     "c": true,
+     "adv": "Olímpico Montijo A",
+     "ed": 228245,
+     "jor": 5,
+     "gc": 1,
+     "gf": 6
+    }
+   ]
+  },
+  {
+   "id": "juvenis",
+   "nome": "Juvenis",
+   "escalao": "Sub-17",
+   "ordem": 0,
+   "fases": [
+    {
+     "ed": 224494,
+     "nome": "2ª Divisão, Série B",
+     "nos": "Nani FA",
+     "tabela": [
+      {
+       "pos": 1,
+       "equipa": "AD Quinta Conde",
+       "j": 9,
+       "v": 8,
+       "e": 0,
+       "d": 1,
+       "gm": 54,
+       "gs": 10,
+       "pts": 24
+      },
+      {
+       "pos": 2,
+       "equipa": "GD EB D. João I",
+       "j": 8,
+       "v": 6,
+       "e": 1,
+       "d": 1,
+       "gm": 49,
+       "gs": 8,
+       "pts": 19
+      },
+      {
+       "pos": 3,
+       "equipa": "CCD Brejos Azeitão",
+       "j": 8,
+       "v": 6,
+       "e": 1,
+       "d": 1,
+       "gm": 43,
+       "gs": 4,
+       "pts": 19
+      },
+      {
+       "pos": 4,
+       "equipa": "Nani FA",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 36,
+       "gs": 10,
+       "pts": 15
+      },
+      {
+       "pos": 5,
+       "equipa": "JFC Sarilhense",
+       "j": 7,
+       "v": 5,
+       "e": 0,
+       "d": 2,
+       "gm": 16,
+       "gs": 6,
+       "pts": 15
+      },
+      {
+       "pos": 6,
+       "equipa": "Cl. Recreio Instrução",
+       "j": 7,
+       "v": 4,
+       "e": 0,
+       "d": 3,
+       "gm": 21,
+       "gs": 8,
+       "pts": 12
+      },
+      {
+       "pos": 7,
+       "equipa": "AD Samouquense",
+       "j": 8,
+       "v": 4,
+       "e": 0,
+       "d": 4,
+       "gm": 17,
+       "gs": 13,
+       "pts": 12
+      },
+      {
+       "pos": 8,
+       "equipa": "GDR O Sindicato",
+       "j": 8,
+       "v": 2,
+       "e": 0,
+       "d": 6,
+       "gm": 19,
+       "gs": 44,
+       "pts": 6
+      },
+      {
+       "pos": 9,
+       "equipa": "EFC Afonsoeirense",
+       "j": 8,
+       "v": 1,
+       "e": 1,
+       "d": 6,
+       "gm": 11,
+       "gs": 37,
+       "pts": 4
+      },
+      {
+       "pos": 10,
+       "equipa": "UFC Moitense",
+       "j": 8,
+       "v": 0,
+       "e": 1,
+       "d": 7,
+       "gm": 10,
+       "gs": 90,
+       "pts": 1
+      },
+      {
+       "pos": 11,
+       "equipa": "ACRU Trab. Zambujalense",
+       "j": 8,
+       "v": 0,
+       "e": 0,
+       "d": 8,
+       "gm": 5,
+       "gs": 51,
+       "pts": 0
+      }
+     ],
+     "jornada": {
+      "n": 10,
+      "jogos": [
+       {
+        "casa": "JFC Sarilhense",
+        "fora": "AD Samouquense",
+        "gc": 4,
+        "gf": 1,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "ACRU Trab. Zambujalense",
+        "fora": "GDR O Sindicato",
+        "gc": 1,
+        "gf": 7,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "CCD Brejos Azeitão",
+        "fora": "EFC Afonsoeirense",
+        "gc": 6,
+        "gf": 0,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "AD Quinta Conde",
+        "fora": "Nani FA",
+        "gc": 5,
+        "gf": 0,
+        "d": "2026-12-20"
+       },
+       {
+        "casa": "GD EB D. João I",
+        "fora": "UFC Moitense",
+        "gc": 22,
+        "gf": 1,
+        "d": "2026-12-20"
+       }
+      ]
+     },
+     "fonte": "FPF"
+    }
+   ],
+   "jogos": [
+    {
+     "id": "224494-j1",
+     "d": "2026-10-04",
+     "h": "10:00",
+     "c": false,
+     "adv": "EFC Afonsoeirense",
+     "ed": 224494,
+     "jor": 1,
+     "gc": 0,
+     "gf": 9
+    },
+    {
+     "id": "224494-j2",
+     "d": "2026-10-11",
+     "h": "09:00",
+     "c": true,
+     "adv": "ACRU Trab. Zambujalense",
+     "ed": 224494,
+     "jor": 2,
+     "gc": 11,
+     "gf": 2
+    },
+    {
+     "id": "224494-j4",
+     "d": "2026-10-25",
+     "h": "10:00",
+     "c": false,
+     "adv": "AD Samouquense",
+     "ed": 224494,
+     "jor": 4,
+     "gc": 1,
+     "gf": 0
+    },
+    {
+     "id": "224494-j5",
+     "d": "2026-11-01",
+     "h": "09:00",
+     "c": true,
+     "adv": "UFC Moitense",
+     "ed": 224494,
+     "jor": 5,
+     "gc": 11,
+     "gf": 1
+    },
+    {
+     "id": "224494-j6",
+     "d": "2026-11-08",
+     "h": "09:00",
+     "c": false,
+     "adv": "GDR O Sindicato",
+     "ed": 224494,
+     "jor": 6,
+     "gc": 0,
+     "gf": 3
+    },
+    {
+     "id": "224494-j7",
+     "d": "2026-11-22",
+     "h": "09:00",
+     "c": true,
+     "adv": "GD EB D. João I",
+     "ed": 224494,
+     "jor": 7,
+     "gc": 2,
+     "gf": 1
+    },
+    {
+     "id": "224494-j9",
+     "d": "2026-12-13",
+     "h": "09:00",
+     "c": true,
+     "adv": "Cl. Recreio Instrução",
+     "ed": 224494,
+     "jor": 9,
+     "adiado": true
+    },
+    {
+     "id": "224494-j10",
+     "d": "2026-12-20",
+     "h": "10:00",
+     "c": false,
+     "adv": "AD Quinta Conde",
+     "ed": 224494,
+     "jor": 10,
+     "gc": 5,
+     "gf": 0
+    },
+    {
+     "id": "224494-j11",
+     "d": "2027-01-10",
+     "h": "10:00",
+     "c": true,
+     "adv": "CCD Brejos Azeitão",
+     "ed": 224494,
+     "jor": 11
+    },
+    {
+     "id": "224494-j8",
+     "d": "2027-01-17",
+     "h": "10:00",
+     "c": false,
+     "adv": "JFC Sarilhense",
+     "ed": 224494,
+     "jor": 8
+    },
+    {
+     "id": "224494-j12",
+     "d": "2027-01-24",
+     "h": "10:00",
+     "c": true,
+     "adv": "EFC Afonsoeirense",
+     "ed": 224494,
+     "jor": 12
+    },
+    {
+     "id": "224494-j13",
+     "d": "2027-01-31",
+     "h": "10:00",
+     "c": false,
+     "adv": "ACRU Trab. Zambujalense",
+     "ed": 224494,
+     "jor": 13
+    },
+    {
+     "id": "224494-j15",
+     "d": "2027-02-14",
+     "h": "10:00",
+     "c": true,
+     "adv": "AD Samouquense",
+     "ed": 224494,
+     "jor": 15
+    },
+    {
+     "id": "224494-j16",
+     "d": "2027-02-21",
+     "h": "10:00",
+     "c": false,
+     "adv": "UFC Moitense",
+     "ed": 224494,
+     "jor": 16
+    },
+    {
+     "id": "224494-j17",
+     "d": "2027-03-07",
+     "h": "10:00",
+     "c": true,
+     "adv": "GDR O Sindicato",
+     "ed": 224494,
+     "jor": 17
+    },
+    {
+     "id": "224494-j18",
+     "d": "2027-03-14",
+     "h": "10:00",
+     "c": false,
+     "adv": "GD EB D. João I",
+     "ed": 224494,
+     "jor": 18
+    },
+    {
+     "id": "224494-j19",
+     "d": "2027-04-04",
+     "h": "10:00",
+     "c": true,
+     "adv": "JFC Sarilhense",
+     "ed": 224494,
+     "jor": 19
+    },
+    {
+     "id": "224494-j20",
+     "d": "2027-04-11",
+     "h": "10:00",
+     "c": false,
+     "adv": "Cl. Recreio Instrução",
+     "ed": 224494,
+     "jor": 20
+    },
+    {
+     "id": "224494-j21",
+     "d": "2027-04-18",
+     "h": "10:00",
+     "c": true,
+     "adv": "AD Quinta Conde",
+     "ed": 224494,
+     "jor": 21
+    },
+    {
+     "id": "224494-j22",
+     "d": "2027-04-25",
+     "h": "10:00",
+     "c": false,
+     "adv": "CCD Brejos Azeitão",
+     "ed": 224494,
+     "jor": 22
+    }
+   ]
+  }
+ ]
+}
